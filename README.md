@@ -67,7 +67,7 @@ cinevault/
 **1. Clone the repository**
 ```bash
 git clone https://github.com/phyconick/CineVault-Movie-E-Ticket-Booking-System.git
-cd cinevault
+cd backend
 ```
 
 **2. Setup the database**
